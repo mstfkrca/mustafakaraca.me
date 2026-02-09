@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth scroll-pt-24">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mustafa Karaca | .NET Developer & AI Enthusiast</title>
+    <meta name="description"
+        content=".NET ve Backend teknolojilerinde uzmanlaşan Yazılım Geliştirici Mustafa Karaca'nın kişisel portföy web sitesi. Projelerimi ve yeteneklerimi keşfedin.">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mustafakaraca.me/">
+    <meta property="og:title" content="Mustafa Karaca | .NET Developer & AI Enthusiast">
+    <meta property="og:description"
+        content=".NET ve Backend teknolojilerinde uzmanlaşan Yazılım Geliştirici Mustafa Karaca'nın kişisel portföy web sitesi.">
+    <meta property="og:image" content="https://mustafakaraca.me/favicon.svg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://mustafakaraca.me/">
+    <meta property="twitter:title" content="Mustafa Karaca | .NET Developer & AI Enthusiast">
+    <meta property="twitter:description"
+        content=".NET ve Backend teknolojilerinde uzmanlaşan Yazılım Geliştirici Mustafa Karaca'nın kişisel portföy web sitesi.">
+    <meta property="twitter:image" content="https://mustafakaraca.me/favicon.svg">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@400;600;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        tech: {
+                            primary: '#00f0ff', // Cyan
+                            secondary: '#7000ff', // Purple
+                            bg: '#050505', // Very Dark Logic
+                            surface: '#0a0a0a', // Slightly Lighter
+                            accent: '#39ff14', // Neon Green
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['"JetBrains Mono"', 'monospace'],
+                    },
+                    animation: {
+                        'blob': 'blob 7s infinite',
+                        'typewriter': 'typewriter 2s steps(40) 1s 1 normal both',
+                        'blink': 'blink 500ms steps(40) infinite normal',
+                    },
+                    keyframes: {
+                        blob: {
+                            '0%': { transform: 'translate(0px, 0px) scale(1)' },
+                            '33%': { transform: 'translate(30px, -50px) scale(1.1)' },
+                            '66%': { transform: 'translate(-20px, 20px) scale(0.9)' },
+                            '100%': { transform: 'translate(0px, 0px) scale(1)' },
+                        },
+                        typewriter: {
+                            'from': { width: '0' },
+                            'to': { width: '100%' }
+                        },
+                        blink: {
+                            'from': { borderRightColor: 'rgba(255,255,255,0.75)' },
+                            'to': { borderRightColor: 'transparent' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-tech-bg text-gray-300 font-sans antialiased overflow-x-hidden">
+
+    <!-- Background Effects -->
+    <div class="fixed inset-0 z-[-1] overflow-hidden pointer-events-none">
+        <div
+            class="absolute top-0 left-1/4 w-96 h-96 bg-tech-secondary/20 rounded-full mix-blend-screen filter blur-3xl opacity-30 animate-blob">
+        </div>
+        <div
+            class="absolute top-0 right-1/4 w-96 h-96 bg-tech-primary/20 rounded-full mix-blend-screen filter blur-3xl opacity-30 animate-blob animation-delay-2000">
+        </div>
+        <div
+            class="absolute -bottom-8 left-1/3 w-96 h-96 bg-tech-accent/20 rounded-full mix-blend-screen filter blur-3xl opacity-30 animate-blob animation-delay-4000">
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 top-0 start-0 border-b border-white/10 bg-tech-bg/80 backdrop-blur-md">
+        <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+            <a href="#" class="flex items-center space-x-3 rtl:space-x-reverse">
+
+            </a>
+            <div class="flex md:order-2 space-x-3 md:space-x-0 rtl:space-x-reverse">
+                <a href="#contact"
+                    class="text-white bg-gradient-to-r from-tech-primary to-tech-secondary hover:bg-gradient-to-br focus:ring-4 focus:outline-none focus:ring-tech-primary/30 font-medium rounded-lg text-sm px-5 py-2.5 text-center me-2 mb-2 transition-all">İletişime
+                    Geç</a>
+                <button data-collapse-toggle="navbar-sticky" type="button"
+                    class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-400 rounded-lg md:hidden hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-gray-600"
+                    aria-controls="navbar-sticky" aria-expanded="false">
+                    <span class="sr-only">Ana menüyü aç</span>
+                    <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none"
+                        viewBox="0 0 17 14">
+                        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M1 1h15M1 7h15M1 13h15" />
+                    </svg>
+                </button>
+            </div>
+            <div class="items-center justify-between hidden w-full md:flex md:w-auto md:order-1" id="navbar-sticky">
+                <ul
+                    class="flex flex-col p-4 md:p-0 mt-4 font-medium border border-white/10 rounded-lg bg-white/5 md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 md:bg-transparent">
+                    <li>
+                        <a href="#home"
+                            class="block py-2 px-3 text-white bg-tech-primary rounded md:bg-transparent md:text-tech-primary md:p-0"
+                            aria-current="page">Ana Sayfa</a>
+                    </li>
+                    <li>
+                        <a href="#about"
+                            class="block py-2 px-3 text-gray-300 rounded hover:bg-white/10 md:hover:bg-transparent md:hover:text-tech-primary md:p-0 transition-colors">Hakkımda</a>
+                    </li>
+                    <li>
+                        <a href="#skills"
+                            class="block py-2 px-3 text-gray-300 rounded hover:bg-white/10 md:hover:bg-transparent md:hover:text-tech-primary md:p-0 transition-colors">Yetenekler</a>
+                    </li>
+                    <li>
+                        <a href="#projects"
+                            class="block py-2 px-3 text-gray-300 rounded hover:bg-white/10 md:hover:bg-transparent md:hover:text-tech-primary md:p-0 transition-colors">Projeler</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Content Sections Container -->
+    <main class="container mx-auto px-4 pt-24 space-y-32">
+
+        <!-- Hero Section -->
+        <section id="home" class="min-h-[80vh] flex flex-col justify-center items-start space-y-6 relative">
+            <div class="absolute top-0 right-0 -z-10 opacity-20">
+                <i class="fas fa-code text-9xl text-tech-primary blur-sm"></i>
+            </div>
+
+
+            <h1 class="text-5xl md:text-7xl font-bold text-white tracking-tight">
+                Mustafa <span
+                    class="text-transparent bg-clip-text bg-gradient-to-r from-tech-primary to-tech-secondary">Karaca</span>
+            </h1>
+
+            <div class="overflow-hidden whitespace-nowrap border-r-4 border-tech-accent animate-typewriter w-0">
+                <h2 class="text-xl md:text-3xl text-gray-400 font-mono">Junior Yazılım Geliştiricisi</h2>
+            </div>
+            <p class="text-gray-400 max-w-lg leading-relaxed">
+                <span class="text-white font-semibold">.NET/Backend</span> teknolojilerinde uzmanlaşıyorum.
+                Modern web standartlarına uygun, sağlam, ölçeklenebilir ve verimli çözümler üretiyorum.
+            </p>
+
+            <div class="flex flex-wrap gap-4 pt-4">
+                <a href="#projects"
+                    class="px-8 py-3 bg-white/5 border border-tech-primary text-tech-primary rounded-md font-mono hover:bg-tech-primary hover:text-black transition-all duration-300">
+                    Projeleri Gör
+                </a>
+                <a href="#contact"
+                    class="px-8 py-3 bg-tech-primary text-black rounded-md font-mono font-bold hover:shadow-[0_0_20px_rgba(0,240,255,0.5)] transition-all duration-300">
+                    Bana Ulaş
+                </a>
+            </div>
+
+            <!-- Social Links -->
+            <div class="flex gap-6 pt-8 text-2xl">
+                <a href="https://github.com/mstfkrca" target="_blank"
+                    class="text-gray-400 hover:text-white hover:-translate-y-1 transition-transform"><i
+                        class="fab fa-github"></i></a>
+                <a href="https://linkedin.com/in/mustafa-karaca-dev" target="_blank"
+                    class="text-gray-400 hover:text-tech-primary hover:-translate-y-1 transition-transform"><i
+                        class="fab fa-linkedin"></i></a>
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=karacamustafa982@gmail.com" target="_blank"
+                    class="text-gray-400 hover:text-tech-accent hover:-translate-y-1 transition-transform"><i
+                        class="fas fa-envelope"></i></a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6">
+                <h2 class="text-3xl md:text-4xl font-bold text-white flex items-center gap-3">
+                    <span class="text-tech-secondary">01.</span> Hakkımda
+                </h2>
+                <div class="h-1 w-20 bg-tech-primary"></div>
+
+                <p class="text-gray-400 leading-relaxed">
+                    <span class="text-white">Karadeniz Teknik Üniversitesi</span> Bilgisayar Programcılığı öğrencisiyim
+                    ve <span class="text-tech-primary">.NET ekosistemi</span> içerisinde backend geliştirmeye
+                    odaklanıyorum.
+                    İlişkisel veritabanı tasarımı (MSSQL) ve n8n ile AI Agent teknolojilerini kullanarak iş süreçlerini
+                    otomatikleştirme konusunda deneyimliyim.
+                </p>
+
+                <p class="text-gray-400 leading-relaxed">
+                    Hackathon ortamlarında kısıtlı sürelerde veritabanı mimarileri tasarlama ve backend
+                    entegrasyonlarını sağlama konusunda kanıtlanmış bir yeteneğe sahibim.
+                    Takım çalışmasına yatkın, sürekli öğrenen ve teknik becerilerini profesyonel bir rolde kullanmayı
+                    hedefleyen biriyim.
+                </p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="bg-white/5 p-4 rounded-lg border-l-4 border-tech-secondary">
+                        <h3 class="text-lg font-bold text-white mb-1"><i
+                                class="fas fa-graduation-cap text-tech-secondary mr-2"></i> Eğitim</h3>
+                        <p class="text-gray-300 text-sm">Karadeniz Teknik Üniversitesi</p>
+                        <p class="text-gray-500 text-xs">Bilgisayar Programcılığı (2024 - Devam)</p>
+                    </div>
+                    <div class="bg-white/5 p-4 rounded-lg border-l-4 border-tech-accent">
+                        <h3 class="text-lg font-bold text-white mb-1"><i
+                                class="fas fa-language text-tech-accent mr-2"></i> Diller</h3>
+                        <p class="text-gray-300 text-sm">Türkçe (Ana Dil)</p>
+                        <p class="text-gray-300 text-sm">İngilizce (Orta Seviye)</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="relative group">
+                <div
+                    class="absolute -inset-1 bg-gradient-to-r from-tech-primary to-tech-secondary rounded-lg blur opacity-25 group-hover:opacity-75 transition duration-1000 group-hover:duration-200">
+                </div>
+                <div class="relative bg-tech-surface p-8 rounded-lg border border-white/10 shadow-2xl">
+                    <div class="text-center space-y-4">
+                        <div class="inline-block p-4 rounded-full bg-white/5 text-tech-primary mb-4">
+                            <i class="fas fa-terminal text-4xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white">Backend Geliştirici</h3>
+                        <p class="text-gray-400 text-sm">Verimli sunucu taraflı mantık ve veritabanı mimarileri
+                            oluşturma.</p>
+
+                        <div class="py-4 border-t border-white/10 mt-4">
+                            <div class="grid grid-cols-2 gap-4 text-left text-sm text-gray-300">
+                                <div><i class="fas fa-check text-tech-accent mr-2"></i> .NET Core / C#</div>
+                                <div><i class="fas fa-check text-tech-accent mr-2"></i> Entity Framework</div>
+                                <div><i class="fas fa-check text-tech-accent mr-2"></i> MSSQL / T-SQL</div>
+                                <div><i class="fas fa-check text-tech-accent mr-2"></i> RESTful APIs</div>
+                                <div><i class="fas fa-check text-tech-accent mr-2"></i> XML / JSON</div>
+                                <div><i class="fas fa-check text-tech-accent mr-2"></i> Git / GitHub</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="space-y-12">
+            <h2 class="text-3xl md:text-4xl font-bold text-white flex items-center justify-end gap-3">
+                Yetenekler & Teknoloji <span class="text-tech-secondary">02.</span>
+            </h2>
+            <div class="flex justify-end">
+                <div class="h-1 w-20 bg-tech-primary"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Backend Card -->
+                <div
+                    class="bg-white/5 p-6 rounded-lg hover:bg-white/10 transition-colors border-t-2 border-tech-primary group">
+                    <div class="text-tech-primary text-4xl mb-4 group-hover:scale-110 transition-transform"><i
+                            class="fas fa-server"></i></div>
+                    <h3 class="text-xl font-bold text-white mb-4">Backend & .NET</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-center"><i class="fas fa-code text-tech-primary/50 mr-2"></i> C# / .NET
+                            Core</li>
+                        <li class="flex items-center"><i class="fas fa-code text-tech-primary/50 mr-2"></i> Entity
+                            Framework</li>
+                        <li class="flex items-center"><i class="fas fa-code text-tech-primary/50 mr-2"></i> RESTful APIs
+                        </li>
+                        <li class="flex items-center"><i class="fas fa-code text-tech-primary/50 mr-2"></i> ADO.NET</li>
+                    </ul>
+                </div>
+
+                <!-- Database Card -->
+                <div
+                    class="bg-white/5 p-6 rounded-lg hover:bg-white/10 transition-colors border-t-2 border-tech-secondary group">
+                    <div class="text-tech-secondary text-4xl mb-4 group-hover:scale-110 transition-transform"><i
+                            class="fas fa-database"></i></div>
+                    <h3 class="text-xl font-bold text-white mb-4">Veritabanı</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-center"><i class="fas fa-table text-tech-secondary/50 mr-2"></i> MSSQL /
+                            T-SQL</li>
+                        <li class="flex items-center"><i class="fas fa-table text-tech-secondary/50 mr-2"></i>
+                            Veritabanı Tasarımı</li>
+                        <li class="flex items-center"><i class="fas fa-table text-tech-secondary/50 mr-2"></i> Saklı
+                            Yordamlar (SP)</li>
+                        <li class="flex items-center"><i class="fas fa-table text-tech-secondary/50 mr-2"></i>
+                            Performans İyileştirme</li>
+                    </ul>
+                </div>
+
+                <!-- Tools & Others Card -->
+                <div
+                    class="bg-white/5 p-6 rounded-lg hover:bg-white/10 transition-colors border-t-2 border-tech-accent group">
+                    <div class="text-tech-accent text-4xl mb-4 group-hover:scale-110 transition-transform"><i
+                            class="fas fa-tools"></i></div>
+                    <h3 class="text-xl font-bold text-white mb-4">Araçlar & Otomasyon</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-center"><i class="fas fa-cog text-tech-accent/50 mr-2"></i> n8n
+                            (Otomasyon)</li>
+                        <li class="flex items-center"><i class="fas fa-robot text-tech-accent/50 mr-2"></i> AI Agent
+                            Entegrasyonu</li>
+                        <li class="flex items-center"><i class="fab fa-python text-tech-accent/50 mr-2"></i> Web
+                            Scraping (Python)</li>
+                        <li class="flex items-center"><i class="fab fa-git-alt text-tech-accent/50 mr-2"></i> Git /
+                            GitHub</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- GitHub Stats Section -->
+        <section id="github-stats" class="space-y-12">
+            <h2 class="text-3xl md:text-4xl font-bold text-white flex items-center gap-3">
+                <span class="text-tech-secondary">02.5.</span> GitHub İstatistikleri
+            </h2>
+            <div class="h-1 w-20 bg-tech-primary"></div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
+                <div class="grid grid-cols-3 gap-4">
+                    <div class="bg-gray-800 p-4 rounded-lg text-center border border-gray-700 shadow-lg">
+                        <i class="fas fa-code-branch text-2xl text-blue-400 mb-2"></i>
+                        <h3 class="text-3xl font-bold text-white">10+</h3>
+                        <p class="text-gray-400 text-sm">Repo Sayısı</p>
+                    </div>
+                    <div class="bg-gray-800 p-4 rounded-lg text-center border border-gray-700 shadow-lg">
+                        <i class="fas fa-layer-group text-2xl text-green-400 mb-2"></i>
+                        <h3 class="text-xl font-bold text-white mt-2">C# & .NET</h3>
+                        <p class="text-gray-400 text-sm mt-1">Ana Teknoloji</p>
+                    </div>
+                    <div class="bg-gray-800 p-4 rounded-lg text-center border border-gray-700 shadow-lg">
+                        <i class="fas fa-server text-2xl text-purple-400 mb-2"></i>
+                        <h3 class="text-xl font-bold text-white mt-2">Backend</h3>
+                        <p class="text-gray-400 text-sm mt-1">Odak Alanı</p>
+                    </div>
+                </div>
+                <div
+                    class="bg-gray-800 p-6 rounded-lg border border-gray-700 flex flex-col justify-center items-center text-center">
+                    <h3 class="text-gray-300 font-semibold mb-4 text-lg">Teknoloji Çantam</h3>
+                    <div class="flex flex-wrap justify-center gap-2">
+                        <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white"
+                            alt="C#" class="h-8">
+                        <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"
+                            alt=".NET" class="h-8">
+                        <img src="https://img.shields.io/badge/MSSQL-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white"
+                            alt="MSSQL" class="h-8">
+                        <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"
+                            alt="Python" class="h-8">
+                        <img src="https://img.shields.io/badge/n8n-FF6584?style=for-the-badge&logo=n8n&logoColor=white"
+                            alt="n8n" class="h-8">
+                        <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"
+                            alt="Git" class="h-8">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- System Architecture Section -->
+        <section id="architecture" class="space-y-12">
+            <h2 class="text-3xl md:text-4xl font-bold text-white flex items-center gap-3">
+                <span class="text-tech-secondary">02.8.</span> Emlak Veri Analizi Mimarisi
+            </h2>
+            <div class="h-1 w-20 bg-tech-primary"></div>
+
+            <div class="bg-white/5 border border-white/10 rounded-lg p-8 md:p-12">
+                <div class="flex flex-col md:flex-row items-center justify-center gap-8 md:gap-0">
+
+                    <!-- Python Box -->
+                    <div class="flex flex-col items-center z-10">
+                        <div
+                            class="w-24 h-24 bg-tech-surface border-2 border-tech-secondary rounded-lg flex items-center justify-center shadow-[0_0_15px_rgba(112,0,255,0.3)]">
+                            <i class="fab fa-python text-5xl text-tech-secondary"></i>
+                        </div>
+                        <p class="mt-4 text-tech-secondary font-mono font-bold">Python Scraper</p>
+                    </div>
+
+                    <!-- Data Flow 1 -->
+                    <div class="hidden md:flex flex-col items-center justify-center w-32 relative h-12 overflow-hidden">
+                        <div class="absolute w-3 h-3 bg-white rounded-full data-dot left-0"></div>
+                        <div class="absolute w-3 h-3 bg-white rounded-full data-dot left-0"></div>
+                        <div class="absolute w-3 h-3 bg-white rounded-full data-dot left-0"></div>
+                        <div class="w-full h-0.5 bg-white/20"></div>
+                    </div>
+                    <!-- Mobile Data Flow Arrow -->
+                    <div class="md:hidden text-white/50 text-2xl"><i class="fas fa-arrow-down"></i></div>
+
+
+                    <!-- n8n Gear -->
+                    <div class="flex flex-col items-center z-10">
+                        <div
+                            class="w-28 h-28 bg-tech-surface border-2 border-tech-primary rounded-full flex items-center justify-center shadow-[0_0_15px_rgba(0,240,255,0.3)] relative">
+                            <!-- Gear SVG -->
+                            <i class="fas fa-cog text-6xl text-tech-primary animate-spin-slow"></i>
+                            <div
+                                class="absolute -top-2 -right-2 bg-tech-accent text-black text-xs font-bold px-2 py-1 rounded-full">
+                                AI</div>
+                        </div>
+                        <p class="mt-4 text-tech-primary font-mono font-bold">n8n Workflow</p>
+                    </div>
+
+                    <!-- Data Flow 2 -->
+                    <div class="hidden md:flex flex-col items-center justify-center w-32 relative h-12 overflow-hidden">
+                        <div class="absolute w-3 h-3 bg-tech-accent rounded-full data-dot left-0"></div>
+                        <div class="absolute w-3 h-3 bg-tech-accent rounded-full data-dot left-0"></div>
+                        <div class="absolute w-3 h-3 bg-tech-accent rounded-full data-dot left-0"></div>
+                        <div class="w-full h-0.5 bg-white/20"></div>
+                    </div>
+                    <!-- Mobile Data Flow Arrow -->
+                    <div class="md:hidden text-white/50 text-2xl"><i class="fas fa-arrow-down"></i></div>
+
+
+                    <!-- Database Cylinder -->
+                    <div class="flex flex-col items-center z-10">
+                        <div class="w-24 h-32 relative">
+                            <!-- Cylinder Shape using CSS/SVG -->
+                            <svg viewBox="0 0 100 140" class="w-full h-full drop-shadow-[0_0_15px_rgba(57,255,20,0.3)]">
+                                <ellipse cx="50" cy="20" rx="45" ry="15" fill="#1a1a1a" stroke="#39ff14"
+                                    stroke-width="2" />
+                                <path d="M5,20 v100 a45,15 0 0 0 90,0 v-100" fill="#0a0a0a" stroke="#39ff14"
+                                    stroke-width="2" />
+                                <ellipse cx="50" cy="120" rx="45" ry="15" fill="#39ff14" opacity="0.1" />
+                                <text x="50" y="80" text-anchor="middle" fill="#39ff14" font-family="monospace"
+                                    font-size="14">MSSQL</text>
+                            </svg>
+                        </div>
+                        <p class="mt-4 text-tech-accent font-mono font-bold">Database</p>
+                    </div>
+
+                </div>
+
+                <div class="mt-12 text-center">
+                    <p
+                        class="text-gray-400 max-w-2xl mx-auto italic border-l-4 border-tech-primary pl-4 bg-white/5 py-2 rounded-r">
+                        "Python ile toplanan veriler, n8n üzerindeki AI ajanları tarafından analiz edilip otomatik
+                        olarak veritabanına işlenir."
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section Placeholder (Optional) -->
+        <section id="projects" class="space-y-12">
+            <h2 class="text-3xl md:text-4xl font-bold text-white flex items-center gap-3">
+                <span class="text-tech-secondary">03.</span> Deneyim & Projeler
+            </h2>
+            <div class="h-1 w-20 bg-tech-primary"></div>
+
+            <div id="projects-container" class="grid md:grid-cols-2 gap-8">
+                <!-- Projects will be loaded dynamically via script.js -->
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="max-w-4xl mx-auto text-center space-y-8 pb-20">
+            <h2 class="text-4xl font-bold text-white">İletişime Geç</h2>
+            <p class="text-gray-400 text-lg">
+                Şu anda Junior Yazılım Geliştirici olarak yeni fırsatlara açığım.
+                Bir sorunuz varsa veya sadece selam vermek isterseniz, size dönüş yapmaktan mutluluk duyarım!
+            </p>
+
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=karacamustafa982@gmail.com" target="_blank"
+                class="inline-block px-10 py-4 border border-tech-primary text-tech-primary font-mono text-lg rounded hover:bg-tech-primary/10 transition-colors">
+                Selam Ver
+            </a>
+
+            <div class="flex justify-center gap-8 pt-8">
+                <a href="https://github.com/mstfkrca" target="_blank"
+                    class="text-2xl text-gray-400 hover:text-white transition-colors">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://linkedin.com/in/mustafa-karaca-dev" target="_blank"
+                    class="text-2xl text-gray-400 hover:text-tech-primary transition-colors">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=karacamustafa982@gmail.com" target="_blank"
+                    class="text-2xl text-gray-400 hover:text-tech-accent transition-colors">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="text-center py-6 text-gray-500 text-sm border-t border-white/5">
+        <p>Tasarım & Kodlama: <span class="text-tech-primary">Mustafa Karaca</span></p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
